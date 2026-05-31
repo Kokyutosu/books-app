@@ -1,0 +1,62 @@
+/* src/App.css */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fb;
+  color: #1a1a2e;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 40px 0 32px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+}
+
+.app-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.list-heading {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.book-count {
+  margin-left: 8px;
+  color: #888;
+  font-weight: normal;
+}
+
+.status-msg {
+  text-align: center;
+  color: #666;
+  padding: 20px 0;
+}
+
+.error-msg {
+  text-align: center;
+  color: #d32f2f;
+  background: #fdecea;
+  border-radius: 8px;
+  padding: 16px;
+}

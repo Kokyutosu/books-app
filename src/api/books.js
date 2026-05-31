@@ -1,0 +1,19 @@
+// src/api/books.js
+
+import axios from 'axios';
+
+const API_URL = 'http://localhost:3001/books';
+
+export const getBooks = async () => {
+  const response = await axios.get(API_URL);
+  return response.data;
+};
+
+export const addBook = async (newBook) => {
+  const response = await axios.post(API_URL, newBook);
+  return response.data;
+};
+
+export const deleteBook = async (id) => {
+  await axios.delete(`${API_URL}/${id}`);
+};
